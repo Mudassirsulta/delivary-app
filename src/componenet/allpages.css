@@ -1,0 +1,71 @@
+/* with this (correct) */
+*{
+  margin: auto;
+  padding: auto;
+  box-sizing: border-box;
+  font-family: poppins, sans-serif !important;
+  
+}
+button{
+    background-color : hsl(45, 90%,60%);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 22px;
+    color: black;
+    cursor: pointer;
+
+}
+
+/* .header{
+  position: fixed;
+    background-color: white;
+
+    box-shadow: 2px 2px 5px grey;
+    height: 80px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.navlink{
+    text-decoration: none;
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    position: relative;
+    right: 150px;
+
+} */
+
+
+.spaces h1,
+.spaces p,
+.spaces .btn {
+  margin-bottom: 25px;
+}
+
+.spaces .btn {
+  margin-bottom: 0;}
+
+.img img{
+    width: 500px;
+    height: auto;
+
+}
+
+.rotateimg{
+    flex-direction: row-reverse;
+  gap: 200px;
+} 
+
+.btnn{
+  display: inline-flex; 
+  
+    
+}
+
+.caard{
+  display: inline-flex;
+}
